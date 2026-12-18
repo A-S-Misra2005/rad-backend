@@ -1,9 +1,13 @@
 {
   "name": "rad-backend",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "RAD (Remote Animal Diagnosis) Node.js, MongoDB, Cloudinary & Agora Backend",
+  "main": "server.js",
+  "engines": {
+    "node": ">=20.19.0"
+  },
   "scripts": {
+    "start": "node server.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
